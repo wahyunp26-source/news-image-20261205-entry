@@ -19,6 +19,8 @@ import struct
 import sys
 import zlib
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 from assets_blob import BLOB
 
 W, H = 1024, 1024
